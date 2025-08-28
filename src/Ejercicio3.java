@@ -36,8 +36,12 @@ public class Ejercicio3 {
         int c = 5;
 
         if (a>=b && a >= c){
-            sout
+            System.out.println("el mayor es " + a);
         } else if(b >= a && b>==c){
+            System.out.println("el mayor es " + b);
+        } else{
+            System.out.println("el mayor es " + c);
+        }
 
 
 
